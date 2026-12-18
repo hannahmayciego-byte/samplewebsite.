@@ -1,0 +1,374 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sweet Treats - Delicious cakes, donuts, cookies and cupcakes.">
+    <title>Sweet Treats | Bakery Shop</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <a href="#home" class="logo">Sweet Treats<span> ♡</span></a>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#menu">Our Menu</a>
+            <a href="#customize">Customize</a>
+            <a href="#cart">My Cart</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <a href="#cart" class="cart-link">
+            🛒 Cart (<span id="cart-count">0</span>)
+        </a>
+    </header>
+
+    <!-- HOME -->
+    <main>
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="eyebrow">WELCOME TO SWEET TREATS</p>
+            <h1>A little sweetness makes every moment special.</h1>
+            <p>
+                Enjoy delicious cakes, freshly made donuts,
+                delightful cookies, and lovely cupcakes.
+                Every treat is made to bring happiness to your day!
+            </p>
+            <a href="#menu" class="btn">Explore Our Menu</a>
+        </div>
+
+        <div class="hero-image">
+            <img
+                src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=1000"
+                alt="Beautiful decorated cake">
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about section" id="about">
+        <div class="section-heading">
+            <p class="eyebrow">OUR STORY</p>
+            <h2>About Sweet Treats</h2>
+        </div>
+
+        <div class="about-content">
+            <img
+                src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=900"
+                alt="Freshly baked pastries">
+
+            <div>
+                <h3>Made with sweetness and love!</h3>
+                <p>
+                    Sweet Treats is a small bakery shop that offers
+                    delicious and delightful desserts for everyone.
+                    We believe that every celebration and ordinary
+                    day becomes sweeter with a little treat.
+                </p>
+                <p>
+                    From beautiful cakes to soft donuts and tasty
+                    cookies, we have something special for every
+                    sweet tooth.
+                </p>
+                <a href="#menu" class="btn">Discover Our Products</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- MENU -->
+    <section class="menu section" id="menu">
+        <div class="section-heading">
+            <p class="eyebrow">MADE FOR YOUR SWEET TOOTH</p>
+            <h2>Our Sweet Menu</h2>
+            <p>Choose your favorite dessert and add it to your cart.</p>
+        </div>
+
+        <div class="filter-buttons">
+            <button class="filter active" data-filter="all">All</button>
+            <button class="filter" data-filter="cake">Cakes</button>
+            <button class="filter" data-filter="donut">Donuts</button>
+            <button class="filter" data-filter="cookie">Cookies</button>
+            <button class="filter" data-filter="cupcake">Cupcakes</button>
+        </div>
+
+        <div class="product-grid">
+
+            <article class="product-card" data-category="cake">
+                <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=700" alt="Chocolate cake">
+                <div class="product-info">
+                    <span class="category">CAKES</span>
+                    <h3>Chocolate Cake</h3>
+                    <p>Rich chocolate cake with creamy frosting.</p>
+                    <div class="product-bottom">
+                        <strong>₱550</strong>
+                        <button class="btn add-btn" data-name="Chocolate Cake" data-price="550">Add to Cart +</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product-card" data-category="cake">
+                <img src="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?w=700" alt="Strawberry cake">
+                <div class="product-info">
+                    <span class="category">CAKES</span>
+                    <h3>Strawberry Cake</h3>
+                    <p>Soft cake with a sweet strawberry flavor.</p>
+                    <div class="product-bottom">
+                        <strong>₱600</strong>
+                        <button class="btn add-btn" data-name="Strawberry Cake" data-price="600">Add to Cart +</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product-card" data-category="donut">
+                <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=700" alt="Glazed donuts">
+                <div class="product-info">
+                    <span class="category">DONUTS</span>
+                    <h3>Glazed Donuts</h3>
+                    <p>Soft and fluffy donuts with sweet glaze.</p>
+                    <div class="product-bottom">
+                        <strong>₱45</strong>
+                        <button class="btn add-btn" data-name="Glazed Donuts" data-price="45">Add to Cart +</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product-card" data-category="donut">
+                <img src="https://images.unsplash.com/photo-1527515545081-5db817172677?w=700" alt="Chocolate donuts">
+                <div class="product-info">
+                    <span class="category">DONUTS</span>
+                    <h3>Chocolate Donuts</h3>
+                    <p>Delicious donuts covered with chocolate.</p>
+                    <div class="product-bottom">
+                        <strong>₱50</strong>
+                        <button class="btn add-btn" data-name="Chocolate Donuts" data-price="50">Add to Cart +</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product-card" data-category="cookie">
+                <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=700" alt="Chocolate chip cookies">
+                <div class="product-info">
+                    <span class="category">COOKIES</span>
+                    <h3>Chocolate Chip Cookies</h3>
+                    <p>Crunchy cookies filled with chocolate chips.</p>
+                    <div class="product-bottom">
+                        <strong>₱35</strong>
+                        <button class="btn add-btn" data-name="Chocolate Chip Cookies" data-price="35">Add to Cart +</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product-card" data-category="cookie">
+                <img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=700" alt="Butter cookies">
+                <div class="product-info">
+                    <span class="category">COOKIES</span>
+                    <h3>Butter Cookies</h3>
+                    <p>Classic cookies with a buttery taste.</p>
+                    <div class="product-bottom">
+                        <strong>₱30</strong>
+                        <button class="btn add-btn" data-name="Butter Cookies" data-price="30">Add to Cart +</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product-card" data-category="cupcake">
+                <img src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?w=700" alt="Vanilla cupcakes">
+                <div class="product-info">
+                    <span class="category">CUPCAKES</span>
+                    <h3>Vanilla Cupcakes</h3>
+                    <p>Soft vanilla cupcakes with creamy frosting.</p>
+                    <div class="product-bottom">
+                        <strong>₱55</strong>
+                        <button class="btn add-btn" data-name="Vanilla Cupcakes" data-price="55">Add to Cart +</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product-card" data-category="cupcake">
+                <img src="https://images.unsplash.com/photo-1576618148400-f54bed99fcfd?w=700" alt="Chocolate cupcakes">
+                <div class="product-info">
+                    <span class="category">CUPCAKES</span>
+                    <h3>Chocolate Cupcakes</h3>
+                    <p>Chocolate cupcakes topped with delicious frosting.</p>
+                    <div class="product-bottom">
+                        <strong>₱60</strong>
+                        <button class="btn add-btn" data-name="Chocolate Cupcakes" data-price="60">Add to Cart +</button>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- CUSTOMIZATION -->
+    <section class="customize section" id="customize">
+        <div class="section-heading">
+            <p class="eyebrow">MADE JUST FOR YOU</p>
+            <h2>Customize Your Treat</h2>
+            <p>Create a dessert that matches your taste and style!</p>
+        </div>
+
+        <form id="custom-form" class="custom-form">
+
+            <label for="custom-product">Choose Product</label>
+            <select id="custom-product" required>
+                <option value="">Select a product</option>
+                <option value="Cake">Cake</option>
+                <option value="Donuts">Donuts</option>
+                <option value="Cookies">Cookies</option>
+                <option value="Cupcakes">Cupcakes</option>
+            </select>
+
+            <label for="custom-flavor">Choose Flavor</label>
+            <select id="custom-flavor" required>
+                <option value="">Select a flavor</option>
+                <option>Chocolate</option>
+                <option>Vanilla</option>
+                <option>Strawberry</option>
+                <option>Blueberry</option>
+                <option>Red Velvet</option>
+            </select>
+
+            <label for="custom-design">Choose Design</label>
+            <select id="custom-design" required>
+                <option value="">Select a design</option>
+                <option>Simple and Minimalist</option>
+                <option>Floral Design</option>
+                <option>Cute and Colorful</option>
+                <option>Birthday Theme</option>
+                <option>Custom Design</option>
+            </select>
+
+            <label for="custom-quantity">Quantity</label>
+            <input type="number" id="custom-quantity" min="1" max="100" value="1" required>
+
+            <label for="custom-message">Additional Instructions</label>
+            <textarea id="custom-message" placeholder="Tell us your preferred colors, decorations, or other requests..."></textarea>
+
+            <button type="submit" class="btn">Add Customized Treat to Cart</button>
+        </form>
+    </section>
+
+    <!-- CART -->
+    <section class="cart-section section" id="cart">
+        <div class="section-heading">
+            <p class="eyebrow">YOUR SWEET SELECTION</p>
+            <h2>My Shopping Cart</h2>
+            <p>Check your selected products before checkout.</p>
+        </div>
+
+        <div class="cart-box">
+            <div id="cart-items">
+                <p class="empty-cart">Your cart is empty. Add some sweet treats! ♡</p>
+            </div>
+
+            <div class="cart-total">
+                <span>Total Amount:</span>
+                <strong id="cart-total">₱0.00</strong>
+            </div>
+
+            <button type="button" id="clear-cart" class="btn secondary-btn">Clear Cart</button>
+            <a href="#checkout" class="btn checkout-link">Proceed to Checkout</a>
+        </div>
+    </section>
+
+    <!-- CHECKOUT -->
+    <section class="checkout section" id="checkout">
+        <div class="section-heading">
+            <p class="eyebrow">ALMOST THERE!</p>
+            <h2>Checkout</h2>
+            <p>Please provide your information to complete your sample order.</p>
+        </div>
+
+        <form id="checkout-form" class="checkout-form">
+
+            <label for="customer-name">Full Name</label>
+            <input type="text" id="customer-name" placeholder="Enter your full name" required>
+
+            <label for="customer-email">Email Address</label>
+            <input type="email" id="customer-email" placeholder="Enter your email" required>
+
+            <label for="customer-phone">Contact Number</label>
+            <input type="tel" id="customer-phone" placeholder="Enter your contact number" required>
+
+            <label for="customer-address">Delivery Address</label>
+            <textarea id="customer-address" placeholder="House number, street, barangay, city..." required></textarea>
+
+            <label for="payment-method">Payment Method</label>
+            <select id="payment-method" required>
+                <option value="">Select payment method</option>
+                <option>Cash on Delivery (Demo)</option>
+                <option>GCash (Demo Only)</option>
+                <option>Bank Transfer (Demo Only)</option>
+            </select>
+
+            <div class="checkout-total">
+                Order Total: <strong id="checkout-total">₱0.00</strong>
+            </div>
+
+            <button type="submit" class="btn">Confirm My Order</button>
+        </form>
+
+        <!-- ORDER CONFIRMATION -->
+        <div id="confirmation" class="confirmation hidden">
+            <h2>Thank You for Ordering! ♡</h2>
+            <p>Your sample order has been recorded on this page.</p>
+            <div id="confirmation-details"></div>
+            <button type="button" id="new-order" class="btn">Place Another Order</button>
+        </div>
+    </section>
+
+    
+
+<div class="section-heading">
+    <p class="section-subtitle">We'd love to hear from you!</p>
+    <h2>Contact Sweet Treats</h2>
+    <p>Follow us on our social media accounts!</p>
+</div>
+
+<div class="contact-info">
+
+    <a class="social-logo facebook"
+       href="https://www.facebook.com/share/1A5sjULPQX/"
+       target="_blank" rel="noopener noreferrer"
+       aria-label="Visit our Facebook">
+        <i class="fa-brands fa-facebook-f"></i>
+    </a>
+
+    <a class="social-logo instagram"
+       href="https://www.instagram.com/_hanameii?gwpx=bnRzczJ0aTk3OXRn"
+       target="_blank" rel="noopener noreferrer"
+       aria-label="Visit our Instagram">
+        <i class="fa-brands fa-instagram"></i>
+    </a>
+
+    <a class="social-logo tiktok"
+       href="https://www.tiktok.com/@hanameishego?_r=1&_t=ZS-9CI2SgoDLHe"
+       target="_blank" rel="noopener noreferrer"
+       aria-label="Visit our TikTok">
+        <i class="fa-brands fa-tiktok"></i>
+    </a>
+
+</div>
+
+    </div>
+</section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <h2>Sweet Treats ♡</h2>
+        <p>Making every moment a little sweeter.</p>
+        <p>© 2026 Sweet Treats. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
